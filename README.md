@@ -15,7 +15,7 @@ Group coursework: Programming for Biomedical Engineering (2026/27).
 - `requirements.txt`: libraries for a fresh environment.
 
 ## Tasks
-1. Optical sensor: plot `heat_beat_signal.csv` against time in seconds and estimate heart rate; explain and justify the method.
+1. Optical sensor: plot `heart_beat_signal.csv` against time in seconds and estimate heart rate; explain and justify the method.
 2. Video: derive and plot mean grayscale intensity per frame over time from `video_of_finger.MOV`, then estimate heart rate.
 3. Explain methods, decisions, results, limitations and improvements in the report, with citations and labelled figures.
 
