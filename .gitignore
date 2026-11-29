@@ -1,0 +1,11 @@
+.venv/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*
+*.zip
+*.MOV
+*.mov
+data/*
+!data/.gitkeep
