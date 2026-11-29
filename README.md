@@ -22,7 +22,6 @@ Group coursework: Programming for Biomedical Engineering (2026/27).
 ## Working together
 The brief asks us to work on `main`; branches and pull requests are not required. Coordinate edits to avoid simultaneous changes to the same files. Pull before working, commit meaningful changes, and push after completing a change. Each member must contribute; the teaching team reviews commit history.
 
-Send your GitHub username to Jiayun to receive a collaborator invitation, accept it, then clone this repository.
 
 ## Submission checklist
 - Notebook with code and outputs.
