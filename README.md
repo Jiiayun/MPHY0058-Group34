@@ -8,7 +8,7 @@ Group coursework: Programming for Biomedical Engineering (2026/27).
 - Paxton Zhang — GitHub: [zyywby123-sys](https://github.com/zyywby123-sys)
 
 ## Project structure
-- `coursework.ipynb`: analysis notebook for Problems 1 and 2.
+- `MPHY0058_Group Coursework.ipynb`: analysis notebook for Problems 1 and 2.
 - `data/`: put the Moodle coursework data here locally (not uploaded).
 - `figures/`: generated figures for the report.
 - `report/`: working report and final PDF (maximum 8 pages).
