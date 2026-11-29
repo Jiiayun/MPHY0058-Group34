@@ -24,11 +24,6 @@ The brief asks us to work on `main`; branches and pull requests are not required
 
 Send your GitHub username to Jiayun to receive a collaborator invitation, accept it, then clone this repository.
 
-## Setup
-Use the official Moodle `MPHY0058_environment.yml` if available. Alternatively, create a Python environment and install `requirements.txt`. Jiayun's computer has an environment named `MPHY0058 (Coursework)` available in the Jupyter kernel picker.
-
-Download the original data separately from Moodle. Do not commit `.venv`, credentials, raw data, or submission ZIPs.
-
 ## Submission checklist
 - Notebook with code and outputs.
 - Separate Word/PDF report, maximum 8 pages.
