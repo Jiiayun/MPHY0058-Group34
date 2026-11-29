@@ -3,8 +3,9 @@
 Group coursework: Programming for Biomedical Engineering (2026/27).
 
 ## Team
-- Jiayun Tao — GitHub: Jiiayun
-- Other members: add your names and GitHub usernames after joining.
+- Jiayun Tao — GitHub: [Jiiayun](https://github.com/Jiiayun)
+- Shengjie Xu — GitHub: [TimXsj](https://github.com/TimXsj)
+- Paxton Zhang — GitHub: [zyywby123-sys](https://github.com/zyywby123-sys)
 
 ## Project structure
 - `coursework.ipynb`: analysis notebook for Problems 1 and 2.
