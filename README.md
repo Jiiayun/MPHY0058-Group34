@@ -12,7 +12,7 @@ Group coursework: Programming for Biomedical Engineering (2026/27).
 - `data/`: put the Moodle coursework data here locally (not uploaded).
 - `figures/`: generated figures for the report.
 - `MPHY0058_Group34_Report final.pdf`: final report in the repository root.
-- `report/`: working documents and reproducibility notes; `Problem 1.docx` is a Part A working draft.
+- `report/`: working documents and reproducibility notes; `Part_A_Optical_Sensor_Report.docx` is a Part A working draft.
 - `requirements.txt`: libraries for a fresh environment.
 
 ## Tasks
@@ -33,4 +33,4 @@ The brief asks us to work on `main`; branches and pull requests are not required
 - Disclose any AI tools, versions and where they were used (Category 2).
 
 ## Final reproducible version
-Use Python 3.13 and install the exact package versions in `requirements.txt`. The final video output uses `opencv-python==5.1.0.95`. The full notebook was rerun with unchanged analysis code; all 1,852 frame means match the collaborator's final data. Canonical filenames have no `_new` suffix. See `report/decoder_reproducibility.md` for the version comparison and limitations.
+Use Python 3.13 and install the exact package versions in `requirements.txt`. The final video output uses `opencv-python==5.1.0.95`. The full notebook was rerun with unchanged analysis code; all 1,852 frame means match the collaborator's final data. Canonical filenames have no `_new` suffix. See `report/Part_B_Reproducibility_Notes.md` for the version comparison and limitations.
