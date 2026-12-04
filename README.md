@@ -30,3 +30,6 @@ The brief asks us to work on `main`; branches and pull requests are not required
 - Report includes all members' names, GitHub usernames and this repository link.
 - Repository public for assessment.
 - Disclose any AI tools, versions and where they were used (Category 2).
+
+## Final reproducible version
+Use Python 3.13 and install the exact package versions in `requirements.txt`. The final video output uses `opencv-python==5.1.0.95`. The full notebook was rerun with unchanged analysis code; all 1,852 frame means match the collaborator's final data. Canonical filenames have no `_new` suffix. See `report/decoder_reproducibility.md` for the version comparison and limitations.
