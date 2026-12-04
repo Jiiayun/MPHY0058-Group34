@@ -11,7 +11,8 @@ Group coursework: Programming for Biomedical Engineering (2026/27).
 - `MPHY0058_Group Coursework.ipynb`: analysis notebook for Problems 1 and 2.
 - `data/`: put the Moodle coursework data here locally (not uploaded).
 - `figures/`: generated figures for the report.
-- `report/`: working report and final PDF (maximum 8 pages).
+- `MPHY0058_Group34_Report final.pdf`: final report in the repository root.
+- `report/`: working documents and reproducibility notes; `Problem 1.docx` is a Part A working draft.
 - `requirements.txt`: libraries for a fresh environment.
 
 ## Tasks
